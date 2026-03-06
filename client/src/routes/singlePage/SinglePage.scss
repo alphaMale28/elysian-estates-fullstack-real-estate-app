@@ -1,0 +1,16 @@
+@use "../../responsive.scss" as *;
+
+.singlePage {
+    display: flex;
+    height: 100vh;
+
+    .leftSide {
+        flex: 3;
+        background-color: $background-color;
+    }
+
+    .rightSide {
+        flex: 2;
+        background-color: $primary-color;
+    }
+}

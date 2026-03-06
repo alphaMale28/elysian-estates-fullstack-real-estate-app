@@ -1,0 +1,42 @@
+$primary-color: #b4ccac;
+$secondary-color: #3c3d3b;
+$accent-color: #70888b;
+$notification-color: #d58b44;
+$text-color: #c4e0e8;
+$background-color: #f0ebe5;
+
+$sm: 576px;
+$md: 768px;
+$lg: 992px;
+$xl: 1200px;
+$xxl: 1400px;
+
+@mixin sm {
+    @media (max-width: $sm) {
+        @content;
+    }
+}
+
+@mixin md {
+    @media (max-width: $md) {
+        @content;
+    }
+}
+
+@mixin lg {
+    @media (max-width: $lg) {
+        @content;
+    }
+}
+
+@mixin xl {
+    @media (max-width: $xl) {
+        @content;
+    }
+}
+
+@mixin xxl {
+    @media (max-width: $xxl) {
+        @content;
+    }
+}

@@ -1,0 +1,65 @@
+@use "../../responsive.scss" as *;
+
+nav {
+    height: 100px;
+    display: flex;
+
+    a {
+        font-weight: 300;
+        font-size: 20px;
+
+        &:hover {
+            transform: scale(1.05);
+        }
+
+        h1 {
+            font-weight: 500;
+        }
+    }
+    span {
+        display: flex;
+        align-items: center;
+    }
+
+    .leftSide {
+        flex: 3;
+        display: flex;
+        background-color: $background-color;
+        align-items: center;
+        // justify-content: space-evenly;
+        gap: 80px;
+
+        .logo {
+            background-color: $primary-color;
+            padding-left: 250px;
+            padding-right: 50px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+        }
+    }
+
+    .rightSide {
+        flex: 2;
+        background-color: $primary-color;
+        display: flex;
+        justify-content: end;
+        align-items: center;
+        gap: 50px;
+        // padding-left: 50px;
+
+        .signIn {
+            background-color: $background-color;
+            padding-right: 250px;
+            padding-left: 30px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+
+            a {
+                display: flex;
+                align-items: center;
+            }
+        }
+    }
+}

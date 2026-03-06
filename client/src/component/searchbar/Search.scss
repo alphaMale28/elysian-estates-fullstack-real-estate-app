@@ -1,0 +1,81 @@
+@use "../../responsive.scss" as *;
+
+.searchbar {
+    display: flex;
+    flex-direction: column;
+    margin-top: 100px;
+    margin-left: 250px;
+
+    .type {
+        button {
+            padding: 12px 26px;
+            border: 1px solid rgb(156, 156, 156);
+            font-weight: 300;
+            font-size: 14px;
+            cursor: pointer;
+
+            &.active {
+                background-color: $primary-color;
+            }
+        }
+    }
+
+    form {
+        .inputs {
+            display: flex;
+            justify-content: space-between;
+            border: 1px solid #999;
+            border-radius: 5px;
+            border-top-left-radius: 0;
+            margin-right: 100px;
+            margin-bottom: 5px;
+
+            input {
+                height: 64px;
+                border: 0;
+                padding: 0px 10px;
+                width: 160px;
+
+                &:first-child {
+                    width: 320px;
+                    border-bottom-left-radius: 5px;
+                }
+
+                &:last-child {
+                    border-top-right-radius: 5px;
+                    border-bottom-right-radius: 5px;
+                }
+            }
+        }
+
+        .button {
+            background-color: $notification-color;
+            width: 500px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            margin-left: auto;
+
+            button {
+                background-color: $notification-color;
+                border: none;
+                cursor: pointer;
+                padding: 10px;
+                padding-right: 500px;
+                color: #fff;
+                background-color: transparent;
+                font-weight: 400;
+                font-size: 20px;
+                display: flex;
+                align-items: center;
+
+                span {
+                    transition: 0.5s;
+                    &:hover {
+                        transform: scale(1.1);
+                    }
+                }
+            }
+        }
+    }
+}

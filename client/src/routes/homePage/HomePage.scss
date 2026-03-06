@@ -1,0 +1,146 @@
+@use "../../responsive.scss" as *;
+
+.homePage {
+    display: flex;
+    height: 100vh;
+
+    .leftSide {
+        flex: 3;
+        background-color: $background-color;
+
+        .wrapper {
+            margin-left: 150px;
+            margin-top: 120px;
+
+            .title-box {
+                margin-left: auto;
+                width: 550px;
+                margin-right: 50px;
+                margin-bottom: -25px;
+
+                .title {
+                    color: rgba($secondary-color, 0.8);
+                }
+                p {
+                    color: rgba($secondary-color, 0.5);
+                }
+            }
+
+            .logo {
+                font-family: "ChristmasHearths", cursive;
+                font-size: 100px;
+                display: flex;
+                flex-direction: column;
+                // background-color: #fff;
+                // padding-left: 60px;
+                position: relative;
+                color: $accent-color;
+                opacity: 0.2;
+
+                // .firstChild {
+                // }
+
+                .secondChild {
+                    position: absolute;
+                    top: 100px;
+                    left: 155px;
+                }
+            }
+
+            .boxes {
+                display: flex;
+                justify-content: space-between;
+                margin-right: 100px;
+                margin-top: 40px;
+
+                h1 {
+                    background-color: $accent-color;
+                    color: $background-color;
+                    display: flex;
+                    justify-content: center;
+                }
+
+                h2 {
+                    border: 1px solid rgba($accent-color, 0.5);
+                    padding: 2px;
+                    color: $accent-color;
+                }
+            }
+        }
+    }
+
+    .rightSide {
+        flex: 2;
+        background-color: $primary-color;
+
+        .hexagon-box {
+            .hexagon-popup {
+                width: 300px;
+                height: 280px;
+                margin-bottom: 10px;
+                /* Hexagon shape */
+                clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+
+                /* Flex to center content */
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                // color: white;
+                overflow: hidden;
+
+                /* Multiple shadows for “puffed up” 3D look */
+                box-shadow:
+                    0 15px 25px rgba(0, 0, 0, 0.3),
+                    0 25px 50px rgba(0, 0, 0, 0.25),
+                    0 35px 75px rgba(0, 0, 0, 0.2),
+                    inset 0 -10px 15px rgba(0, 0, 0, 0.2);
+
+                /* Slight perspective tilt */
+                // transform: perspective(800px) rotateX(10deg) rotateY(10deg);
+                // transform: perspective(800px) rotateX(0deg) rotateY(0deg) scale(1.08);
+                transition:
+                    transform 0.4s ease,
+                    box-shadow 0.4s ease;
+            }
+
+            .hexagon-popup:hover {
+                transform: perspective(800px) rotateX(-15deg) rotateY(-15deg) scale(1.08);
+                // transform: perspective(800px) rotateX(10deg) rotateY(10deg);
+                box-shadow:
+                    0 25px 50px rgba(0, 0, 0, 0.4),
+                    0 40px 80px rgba(0, 0, 0, 0.35),
+                    0 55px 100px rgba(0, 0, 0, 0.3),
+                    inset 0 -10px 20px rgba(0, 0, 0, 0.25);
+            }
+
+            // .hexagon-popup:nth-child(even) {
+            //     margin-bottom: -135px; /* half of hexagon height */
+            //     margin-left: 235px;
+            // }
+            // .hexagon-popup:nth-child(odd) {
+            //     margin-bottom: -135px; /* half of hexagon height */
+            // }
+            .hexagon-popup:nth-child(3n + 1) {
+                margin-bottom: -135px; /* half of hexagon height */
+            }
+            .hexagon-popup:nth-child(3n + 2) {
+                margin-bottom: -425px; /* half of hexagon height */
+                margin-left: 232px;
+            }
+            .hexagon-popup:nth-child(3n + 3) {
+                margin-left: 465px;
+                // margin-bottom: -435px; /* half of hexagon height */
+            }
+
+            img {
+                height: 300px;
+                transition: 0.5s;
+
+                &:hover {
+                    transform: scale(1.05);
+                }
+            }
+        }
+    }
+}
