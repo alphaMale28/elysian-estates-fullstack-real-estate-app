@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./Search.scss";
+import "./Searchbar.scss";
 
 const types = ["For Rent", "For Sale"];
 
